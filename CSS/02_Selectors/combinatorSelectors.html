@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*Decendent*/
+        section div{
+            background-color: yellow;
+        }
+        /*child*/
+        section > div{
+            background-color: red;
+        }
+        /*general siblings*/
+        section ~ div{
+            background-color: aqua;
+        }
+        /*adjacent sibling*/
+        section + div {
+            background-color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h1> Learn Combinator Selectors
+    <!--There are 4 types :
+    1) Decendent : targets direct child as well as nested child elements 
+    -denoted by empty space ( )
+    2) Child : target direct child elements
+    - denoted by greater then symbol (>)
+    3) gernal Siblings : targets multiple  elements after the closing tag
+    -denoted by tidle symbol (~) 
+    4) Adjacent Sibling : targets single element which is immidate after the closing tag
+    -denoted by (+) symbol
+    --></h1>
+
+    <section>
+        <div>div 1</div>
+        <div>div 2</div>
+        <article>
+            <div>div 3</div>
+            <div>div 4</div>
+        </article>
+        <div>div 5</div>
+    </section>
+    <aside>Aside 1</aside>
+    <div>div 6</div>
+    <div>div 7</div>
+    <nav>nav1</nav>
+    <div>div 8</div>
+</body>
+</html>

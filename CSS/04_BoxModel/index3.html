@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- Character Encoding -->
+    <meta charset="UTF-8">
+
+    <!-- Responsive Website -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CSS Units Example</title>
+
+    <style>
+        /* Whole page background */
+        body {
+            background-color: rosybrown;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        /* =====================================================
+           1. PX (Pixel)
+           Fixed / Absolute Unit
+           ===================================================== */
+
+        .box {
+            height: 200px;
+            width: 200px;
+            border: 10px solid black;
+            margin-bottom: 30px;
+            padding: 10px;
+        }
+
+        /* =====================================================
+           2. Another Pixel Example
+           ===================================================== */
+
+        .box2 {
+            height: 100px;
+            width: 100px;
+            background-color: blueviolet;
+            border: 10px solid black;
+            margin-bottom: 30px;
+        }
+
+        /* =====================================================
+           3. Percentage (%)
+           Relative to Parent
+           ===================================================== */
+
+        .box3 {
+            height: 100px;
+            width: 300px;
+            background-color: brown;
+            margin-bottom: 30px;
+        }
+
+        .child {
+            /* 50% of Parent Width = 150px */
+            width: 50%;
+
+            /* 50% of Parent Height = 50px */
+            height: 50%;
+
+            background-color: blueviolet;
+        }
+
+        /* =====================================================
+           4. Section Example
+           ===================================================== */
+
+        section {
+            background-color: yellow;
+            padding: 20px;
+            margin-bottom: 30px;
+        }
+
+        /* =====================================================
+           5. EM Unit
+           1em = Current Font Size
+           ===================================================== */
+
+        .box4 {
+            font-size: 200px;
+
+            /* 1em = 200px */
+            width: 1em;
+            height: 1em;
+
+            background-color: green;
+            margin-bottom: 30px;
+        }
+
+        /* =====================================================
+           6. REM Unit
+           1rem = Root(html) Font Size (Default = 16px)
+           ===================================================== */
+
+        .box5 {
+            width: 10rem;
+            height: 10rem;
+            background-color: crimson;
+            margin-bottom: 30px;
+        }
+
+        /* =====================================================
+           7. Viewport Width & Height
+           ===================================================== */
+
+        .box6 {
+            width: 50vw; /* 50% of Browser Width */
+            height: 20vh; /* 20% of Browser Height */
+            background-color: orange;
+            margin-bottom: 30px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1>CSS Units Examples</h1>
+
+    <hr>
+
+    <!-- ===================================================
+         PX (Pixel)
+         =================================================== -->
+
+    <h2>1. PX (Pixel)</h2>
+
+    <!--
+        px = Fixed Unit
+        Height = 200px
+        Width = 200px
+    -->
+
+    <div class="box">
+        This Box is 200px × 200px
+    </div>
+
+    <div class="box2"></div>
+
+    <hr>
+
+    <!-- ===================================================
+         Percentage (%)
+         =================================================== -->
+
+    <h2>2. Percentage (%)</h2>
+
+    <!--
+        Parent Width = 300px
+
+        Child Width = 50%
+
+        Therefore:
+        Child Width = 150px
+
+        Parent Height =100px
+
+        Child Height =50px
+    -->
+
+    <div class="box3">
+        <div class="child"></div>
+    </div>
+
+    <hr>
+
+    <!-- ===================================================
+         Section
+         =================================================== -->
+
+    <h2>3. Section Tag</h2>
+
+    <section>
+        This is a Section Element.
+    </section>
+
+    <hr>
+
+    <!-- ===================================================
+         EM Unit
+         =================================================== -->
+
+    <h2>4. EM Unit</h2>
+
+    <!--
+        font-size = 200px
+
+        1em = 200px
+
+        Therefore
+
+        width = 200px
+
+        height =200px
+    -->
+
+    <div class="box4"></div>
+
+    <hr>
+
+    <!-- ===================================================
+         REM Unit
+         =================================================== -->
+
+    <h2>5. REM Unit</h2>
+
+    <!--
+        Default Root Font Size
+
+        html =16px
+
+        10rem
+
+        =10 ×16
+
+        =160px
+    -->
+
+    <div class="box5"></div>
+
+    <hr>
+
+    <!-- ===================================================
+         VH & VW
+         =================================================== -->
+
+    <h2>6. Viewport Units (vh & vw)</h2>
+
+    <!--
+        50vw = 50% Browser Width
+
+        20vh = 20% Browser Height
+    -->
+
+    <div class="box6"></div>
+
+    <hr>
+
+    <!-- ===================================================
+         IMPORTANT INTERVIEW NOTES
+         =================================================== -->
+
+    <h2>Important Notes</h2>
+
+    <pre>
+
+1. px  = Absolute Unit (Fixed)
+
+2. %   = Relative to Parent Element
+
+3. vh  = Relative to Browser Height
+
+4. vw  = Relative to Browser Width
+
+5. em  = Relative to Current Element Font Size
+
+6. rem = Relative to Root(html) Font Size
+
+--------------------------------------------------
+
+Default Font Size
+
+1em  = 16px
+
+1rem = 16px
+
+(Unless font-size is changed.)
+
+--------------------------------------------------
+
+Difference
+
+em  → Depends on Current Element
+
+rem → Depends on Root(html)
+
+--------------------------------------------------
+
+Interview Question
+
+Which unit should we use?
+
+px  → Borders, Icons
+
+%   → Responsive Child Elements
+
+vh/vw → Full Screen Layouts
+
+em  → Component-based Sizing
+
+rem → Fonts, Margin, Padding, Responsive Websites
+
+    </pre>
+
+</body>
+
+</html>

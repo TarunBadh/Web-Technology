@@ -1,0 +1,15 @@
+@import url(./basic.css);
+h3{
+    /* CSS Local Variable */
+    --b7:red;
+    --qsp:aqua;
+    background-color: var(--primary);
+    color: var(--b7);
+}
+div{
+    background-color: var(--b7) !important;
+} 
+html{
+    /*Global*/
+    --primary : pink;
+}
