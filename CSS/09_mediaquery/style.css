@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+/*MOBILE-FIRST APPROCH*/
+h1{
+    background-color: lightgray;
+    padding: 5px; 
+    text-align: center;
+    font-size: 12px;
+    transition: .2s;
+}
+/*MOBILE - S*/
+@media (min-width : 320px) {
+    h1{
+        background-color: lightblue;
+        font-size: 14px;
+        padding: 8px;
+    }
+}
+/*Moble 'M'*/
+@media (min-width : 375px) {
+    h1{
+        background-color: lightgreen;
+        font-size: 16px;
+        padding: 10px;
+    }
+}
+/*Moble L*/
+@media (min-width : 475px) {
+    h1{
+        background-color: lightcyan;
+        font-size: 18px;
+        padding: 12px;
+    }
+}
+/*Tablet*/
+@media (min-width : 768px) {
+    h1{
+        background-color: rgb(221, 221, 103);
+        font-size: 20px;
+        padding: 14px;
+    }
+}
+/*Laptop*/
+@media (min-width : 1024px) {
+    h1{
+        background-color: lightseagreen;
+        font-size: 22px;
+        padding: 16px;
+    }
+}
+/*Laptop L*/
+@media (min-width : 1440px) {
+    h1{
+        background-color: lightsalmon;
+        font-size: 24px;
+        padding: 18px;
+    }
+}

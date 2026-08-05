@@ -1,0 +1,23 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+.flex_box{
+    background-color: whitesmoke;
+    width: 70%;
+    }
+.lo{
+    text-decoration: underline blue;
+    text-decoration-line: underline ;
+}
+.logo{
+    color: black;
+    font-size: 27px;
+    text-align: left;
+    padding: 20px
+}
+.input{
+    
+}

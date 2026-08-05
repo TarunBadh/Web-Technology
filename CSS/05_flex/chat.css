@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+body{
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Navbar{
+    background-color: whitesmoke;
+    height: auto;               /* Changed from 450px to auto so content doesn't spill out */
+    width: 400px;
+    border: 1px magenta;    /* MOVED HERE: Main outer black frame */
+    border-radius: 20px;        /* MOVED HERE: Curved corners for the outer frame */
+    overflow: hidden;           /* MAGIC FIX: Clips the sharp magenta header inside the curve */
+}
+.Lets_Chat{
+    background-color: magenta;
+    color: white;
+    font-size: medium;
+    text-align: start;
+    padding: 15px;              /* Slight padding increase to match image look */
+}
+.para{
+    text-align: center;
+    padding: 20px;
+}
+.input{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 20px 20px 20px; /* Adjusted padding since it is no longer the main border box */
+}
+.Input{
+    padding: 10px;
+    margin: 10px 0;             /* Changed to vertical margin only to keep inputs full width */
+    border: 1px solid black;
+    border-radius: 20px;
+}
+.Queries{
+    padding: 20px 10px;         /* Keeps horizontal padding while expanding height */
+    border-radius: 20px;        /* Changed to 20px to match other inputs perfectly */
+}
+.btn{
+    background-color: magenta;
+    border: none;               /* Fixed border syntax error */
+    color: white;               /* Makes text readable over magenta background */
+    padding: 10px;
+    margin: 10px 0 0 0;
+    border-radius: 20px;
+    cursor: pointer;
+}
